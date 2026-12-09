@@ -6,32 +6,112 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <!-- title and meta tags - safe to update
-        TODO: update title and meta tag per page -->
+             TODO: update title and meta tag per page -->
         <title>Webpage Title Placeholder</title>
         <meta name="description" content="">
         <meta name="keywords" content="">
         <!-- favicon links
-        TODO: add assets for icons -->
+             TODO: add assets for icons -->
         <link href="" rel="shortcut icon" type="image/x-icon">
         <link href="" rel="icon" type="image/png" sizes="32x32">
         <link href="" rel="apple-touch-icon" type="image/png" sizes="180x180">
         <link href="" rel="icon" type="image/png" sizes="192x192">
         <!-- styling assets -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-        <link href="css/custom.css" rel="stylesheet" media="all" type="text/css">
+        <link href="css/codebridge-pages.css" rel="stylesheet">
     </head>
-    <body>
-    <header>
+    <body class="cb-page">
+        <header class="cb-header">
+            <div class="cb-nav-wrap">
+                <a class="cb-brand" href="home.html">CodeBridge</a>
+                <button class="cb-menu-toggle" type="button" aria-controls="site-nav"
+                        aria-expanded="false" aria-label="Open navigation" hidden>
+                    <span></span><span></span><span></span>
+                </button>
 
-    </header>
-    <main>
+                <nav class="cb-nav" id="site-nav" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="home.html" aria-current="page">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="mentorship.html">Mentorship</a></li>
+                        <li><a href="opportunities.html">Opportunities</a></li>
+                        <li><a href="involved.html">Get Involved</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
 
-    </main>
-    <footer>
+        </main>
+        <footer class="cb-footer">
+            <div class="cb-footer-wrap">
+                <section aria-labelledby="footer-contact-title">
+                    <h2 id="footer-contact-title">Contact Us</h2>
+                    <form class="cb-footer-form" action="#" method="post">
+                        <label for="footer-name">Name</label>
+                        <input id="footer-name" name="name" type="text" required>
 
-    </footer>
-    <!-- scripting assets -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" type="module"></script>
-    <script src="scripts/custom.js" defer></script>
+                        <label for="footer-email">Email</label>
+                        <input id="footer-email" name="email" type="email" required>
+
+                        <label for="footer-message">Message</label>
+                        <textarea id="footer-message" name="message" rows="3" required></textarea>
+
+                        <button class="cb-button" type="submit">Send Message</button>
+                    </form>
+                </section>
+
+                <nav aria-label="Footer sitemap">
+                    <details class="cb-footer-sitemap" open>
+                        <summary class="cb-footer-sitemap-toggle">Sitemap</summary>
+                        <ul class="cb-footer-links">
+                            <li><a href="home.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="programs.html">Programs</a></li>
+                            <li><a href="mentorship.html">Mentorship</a></li>
+                            <li><a href="opportunities.html">Opportunities</a></li>
+                            <li><a href="involved.html">Get Involved</a></li>
+                        </ul>
+                    </details>
+                </nav>
+
+                <section aria-labelledby="footer-info-title">
+                    <h2 id="footer-info-title">CodeBridge</h2>
+                    <address>
+                        351 W University Blvd<br>
+                        Cedar City, UT 84720<br>
+                        <a href="mailto:hello@codebridge.org">hello@codebridge.org</a>
+                    </address>
+
+                    <ul class="cb-footer-social" aria-label="Social media">
+                        <li>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="CodeBridge on GitHub">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.17c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.72 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.19a11.1 11.1 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.63 1.59.23 2.77.11 3.06.74.81 1.19 1.85 1.19 3.11 0 4.45-2.71 5.42-5.29 5.71.41.36.78 1.07.78 2.15v3.19c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="CodeBridge on LinkedIn">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                    <path d="M6.94 8.5H3.56V19.5h3.38V8.5ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 12.92c0-2.66-1.42-4.42-3.83-4.42-1.76 0-2.66.96-3.11 1.64V8.5h-3.38c.04.95 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.87-1.35 1.89-1.35 1.33 0 1.86 1.01 1.86 2.5V19.5h3.38v-6.58h-.31Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="CodeBridge on Instagram">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                                    <path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <p class="cb-footer-copy">&copy; 2026 CodeBridge. All rights reserved.</p>
+                </section>
+            </div>
+        </footer>
+        <!-- scripting assets -->
+        <script src="scripts/codebridge-pages.js"></script>
     </body>
 </html>
