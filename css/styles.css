@@ -32,14 +32,19 @@ main div a {
     justify-content:center;
     display:flex;
     align-items:center;
-    height:100vh;
     text-align:center;
-    padding: 0 20px;
     font-size:5em;
     color:khaki;
+    margin: 0;
+    padding: 40px 20px 0; 
+    animation: fadeIn 2s ease-in both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 header h1 {
-    text-align:center;
+    text-align:center;                     
 }
 footer li {
     display: flex;
@@ -48,4 +53,36 @@ footer li {
     margin:0px;
     padding:0px;
     gap:50px;
+}
+.form-field {
+    color:khaki;
+}
+.form-text {
+    color:white;
+    opacity: 70%;
+}
+.btn {
+    color:black;
+}
+.contact-form {
+    justify-content:center;
+    font-size:2em;
+    align-items:center;
+    text-align:center;
+}
+.contact-form .btn {
+    font-size:1em;
+}
+.form-control {
+    font-size:25px;
+}
+.time-lapse {
+    justify-content:center;
+}
+.video-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
 }
