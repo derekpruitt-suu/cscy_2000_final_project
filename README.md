@@ -8,6 +8,4 @@ This is the starter repository for your final project. Inside you will find the 
   * scripts - Folder for all JavaScript files
   * media - Folder for all media (audio/video)
 
-Use this existing folder structure to start your final project. 
-
-CodeBridge developed by Tyler Childs, Deniz Cetinkaya, and Derek Pruitt.
+Use this existing folder structure to start your final project.
