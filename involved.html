@@ -1,16 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>CodeBridge - Get Involved</title>
-  <link rel ="stylesheet" href ="css/styles.css">
+   <!-- compatibility meta tags - do not remove -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <!-- title and meta tags - safe to update
+             TODO: update title and meta tag per page -->
+        <title>CodeBridge</title>
+        <meta name="description" content="">
+        <meta name="keywords" content="">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap" rel="stylesheet">
+        <!-- favicon links
+             TODO: add assets for icons -->
+        <link href="" rel="shortcut icon" type="image/x-icon">
+        <link href="" rel="icon" type="image/png" sizes="32x32">
+        <link href="" rel="apple-touch-icon" type="image/png" sizes="180x180">
+        <link href="" rel="icon" type="image/png" sizes="192x192">
+        <!-- styling assets -->
+        <link href="css/codebridge-pages.css" rel="stylesheet">
 </head>
-<body>
-<header>
-  <h1>Get Involved</h1>
-</header>
+<body class ="cb-page">
+  <header class="cb-header">
+    <div class="cb-nav-wrap">
+      <a class="cb-brand" href="home.html">CodeBridge</a>
+      <button class="cb-menu-toggle" type="button" aria-controls="site-nav"
+              aria-expanded="false" aria-label="Open navigation" hidden>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="cb-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="mentorship.html">Mentorship</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="involved.html" aria-current="page">Get Involved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 <div class ="contact-form">
 <div class="form-text">
   Information is retained for contact purposes only.
@@ -68,5 +99,7 @@
 <br>
 <button type="button" class="btn">Submit</button>
 </div>
+ <footer class="cb-footer">CodeBridge</footer>
+ <script src="scripts/codebridge-pages.js"></script>
 </body>
 </html>
