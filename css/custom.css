@@ -59,6 +59,22 @@
     background-position: center;
 }
 
+.cb-content-figure {
+    margin: 1.5rem 0;
+}
+
+.cb-content-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.cb-caption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
 @media (max-width: 48rem) {
     .cb-inner-page main > section {
         padding: 1.25rem;
