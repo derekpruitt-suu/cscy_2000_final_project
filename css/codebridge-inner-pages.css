@@ -1,0 +1,368 @@
+
+/* CodeBridge - About Us and Programs */
+
+/* Dark blue background */
+body.cb-page.cb-inner-page {
+  background: linear-gradient(
+    145deg,
+    #0c1930 0%,
+    #142b49 45%,
+    #24517d 100%
+  ) !important;
+
+  color: #ffffff;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.cb-inner-page main {
+  background: transparent;
+  color: #ffffff;
+}
+
+/* Main headings and text */
+.cb-inner-page main h1,
+.cb-inner-page main h2,
+.cb-inner-page main h3 {
+  color: #ffffff !important;
+}
+
+.cb-inner-page main p {
+  color: #d9e6f4;
+  line-height: 1.65;
+}
+
+/* Hero sections */
+.cb-inner-page .cb-hero,
+.cb-inner-page main > section:first-child {
+  background: linear-gradient(
+    120deg,
+    #142b49,
+    #2459a6
+  ) !important;
+
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.cb-inner-page .cb-hero h1 {
+  color: #ffffff !important;
+}
+
+.cb-inner-page .cb-hero p {
+  color: #eaf3fc !important;
+}
+
+/* Content cards */
+.cb-inner-page .cb-card {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cb-inner-page .cb-card h2,
+.cb-inner-page .cb-card h3 {
+  color: #142b49 !important;
+}
+
+.cb-inner-page .cb-card p {
+  color: #334155 !important;
+}
+
+/* Who We Support */
+.cb-inner-page .cb-support {
+  background: #24476d;
+  padding: 1.75rem;
+  border-radius: 14px;
+  margin-block: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Compare Programs */
+.cb-inner-page .cb-compare {
+  background: #1c3859;
+  padding: 1.5rem;
+  border-radius: 14px;
+  margin-block: 2rem;
+}
+
+/* Comparison table */
+.cb-inner-page table {
+  background: #ffffff;
+  color: #142b49;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cb-inner-page th {
+  background: #2459a6;
+  color: #ffffff !important;
+}
+
+.cb-inner-page td {
+  color: #142b49;
+}
+
+/* What's Next */
+.cb-inner-page .cb-next {
+  background: #24476d;
+  border-radius: 14px;
+  margin-block: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cb-inner-page .cb-next .cb-button {
+  background: #2459a6;
+  color: #ffffff;
+  border-color: #f4d58a;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .cb-inner-page .cb-support,
+  .cb-inner-page .cb-compare {
+    padding: 1rem;
+  }
+
+  .cb-inner-page .cb-compare {
+    overflow-x: auto;
+  }
+}
+
+
+/* Programs - Comparison and next steps */
+
+.cb-programs-page .cb-compare {
+  background: #183756;
+  border: 1px solid #345777;
+  border-radius: 16px;
+  padding: 28px;
+  margin: 30px auto;
+  max-width: 1100px;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.cb-programs-page .cb-compare h2 {
+  margin: 0;
+  flex: 1;
+  color: #ffffff !important;
+}
+
+.cb-programs-page #comparison-button {
+  background: #27496d;
+  color: #ffffff !important;
+  border: 1px solid #6081a5;
+  padding: 10px 16px;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.cb-programs-page #program-comparison {
+  flex-basis: 100%;
+  width: 100%;
+  min-width: 0;
+}
+
+.cb-programs-page .cb-compare caption,
+.cb-programs-page .cb-compare p {
+  color: #d9e6f4 !important;
+  text-align: left;
+  font-weight: 400;
+  padding: 0 0 12px;
+}
+
+/* Balanced table columns */
+.cb-programs-page .cb-compare table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cb-programs-page .cb-compare tr > :first-child {
+  width: 30%;
+}
+
+.cb-programs-page .cb-compare tr > :nth-child(2) {
+  width: 35%;
+}
+
+.cb-programs-page .cb-compare tr > :nth-child(3) {
+  width: 35%;
+}
+
+.cb-programs-page .cb-compare thead th {
+  background: #2459a6;
+  color: white !important;
+  padding: 15px;
+  text-align: left;
+}
+
+.cb-programs-page .cb-compare tbody th,
+.cb-programs-page .cb-compare tbody td {
+  background: #ffffff;
+  color: #142b49 !important;
+  padding: 15px;
+  border: 1px solid #dce6f0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.cb-programs-page .cb-compare tbody tr > :first-child {
+  font-weight: 600;
+}
+
+.cb-programs-page .cb-compare tbody tr:nth-child(even) > * {
+  background: #edf4fb;
+}
+
+/* Compact What's Next section */
+.cb-programs-page .cb-next {
+  background: #183756;
+  border: 1px solid #345777;
+  border-radius: 16px;
+  padding: 24px 28px;
+  max-width: 1100px;
+  margin: 26px auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.cb-programs-page .cb-next h2 {
+  margin: 0 auto 0 0;
+  color: #ffffff !important;
+}
+
+.cb-programs-page .cb-next .cb-button {
+  background: #2459a6;
+  color: #ffffff !important;
+  border: 1px solid #6081a5;
+  border-radius: 8px;
+  min-width: 165px;
+  padding: 12px 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cb-programs-page .cb-next .cb-button:hover {
+  background: #f4d58a;
+  color: #142b49 !important;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .cb-programs-page .cb-compare,
+  .cb-programs-page .cb-next {
+    padding: 16px;
+  }
+
+  .cb-programs-page .cb-compare h2,
+  .cb-programs-page .cb-next h2 {
+    flex-basis: 100%;
+  }
+
+  .cb-programs-page .cb-compare table {
+    font-size: 0.85rem;
+  }
+
+  .cb-programs-page .cb-compare th,
+  .cb-programs-page .cb-compare td {
+    padding: 9px;
+  }
+
+  .cb-programs-page .cb-next .cb-button {
+    flex: 1;
+    min-width: 120px;
+  }
+}
+
+/* Refined color palette */
+
+body.cb-page.cb-inner-page {
+  background: linear-gradient(
+    145deg,
+    #101c30,
+    #142b49,
+    #294766
+  ) !important;
+}
+
+/* Softer comparison panel */
+.cb-programs-page .cb-compare,
+.cb-programs-page .cb-next {
+  background: #192e48;
+  border-color: #42566d;
+}
+
+/* Muted table header */
+.cb-programs-page .cb-compare thead th {
+  background: #294766;
+  color: #f5eddf !important;
+}
+
+/* Cream table cells */
+.cb-programs-page .cb-compare tbody td,
+.cb-programs-page .cb-compare tbody th {
+  background: #f5eddf;
+  color: #142b49 !important;
+  border-color: #ded3c1;
+}
+
+/* Alternating cream rows */
+.cb-programs-page .cb-compare tbody tr:nth-child(even) > * {
+  background: #eee3d2;
+}
+
+/* Slightly darker first column */
+.cb-programs-page .cb-compare tbody tr > :first-child {
+  background: #e8dcc7;
+  font-weight: 600;
+}
+
+/* Warm accent buttons */
+.cb-programs-page .cb-next .cb-button {
+  background: #f4d58a;
+  color: #142b49 !important;
+  border: 1px solid #f4d58a;
+}
+
+.cb-programs-page .cb-next .cb-button:hover {
+  background: #e8c16b;
+}
+
+/* Consistent About Us button */
+
+.cb-about-page .cb-support .cb-button {
+  background: #f4d58a;
+  color: #142b49 !important;
+  border: 1px solid #f4d58a;
+  border-radius: 8px;
+  padding: 12px 20px;
+}
+
+.cb-about-page .cb-support .cb-button:hover {
+  background: #e8c16b;
+  color: #142b49 !important;
+}
+
+/* Match the Programs section background */
+
+.cb-about-page .cb-support {
+  background: #192e48;
+  border-color: #42566d;
+}
+
+.cb-about-page .cb-support p {
+  color: #d9e6f4 !important;
+  font-weight: 400;
+}
