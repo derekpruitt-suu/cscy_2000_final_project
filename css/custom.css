@@ -1,1 +1,66 @@
 /* custom styling for bootstrap overrides */
+/* Legibility & layout support for inner pages */
+.cb-inner-page main > section {
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 14px;
+    background: rgba(12, 25, 48, 0.55);
+}
+
+.cb-inner-page main > section:first-child {
+    background: linear-gradient(120deg, #142b49, #2459a6);
+}
+
+.cb-inner-page .cb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+}
+
+.cb-inner-page .cb-card {
+    padding: 1.5rem;
+    background: #faf8f4;
+    color: #142b49;
+    border-radius: 14px;
+}
+
+.cb-inner-page .cb-card p {
+    color: #1e293b;
+    margin: 0.5rem 0 0;
+}
+
+.cb-inner-page .cb-track-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.cb-inner-page .cb-track-list li {
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cb-inner-page .cb-track-list p {
+    margin: 0.4rem 0 0;
+}
+
+.cb-mentorship-page .cb-hero-photo {
+    background-image: url("../images/codebridge-mentorship.png");
+    background-position: center;
+}
+
+.cb-opportunities-page .cb-hero-photo {
+    background-image: url("../images/codebridge-opportunities.png");
+    background-position: center;
+}
+
+@media (max-width: 48rem) {
+    .cb-inner-page main > section {
+        padding: 1.25rem;
+    }
+}
